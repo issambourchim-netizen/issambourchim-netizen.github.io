@@ -1,0 +1,1 @@
+[{      "relation": ["delegate_permission/common.handle_all_urls"],      "target": {        "namespace": "android_app",        "package_name": "io.github.issambourchim_netizen.twa",        "sha256_cert_fingerprints": ["B9:E0:01:7A:48:EA:18:E5:74:63:F7:D2:69:51:FB:B6:4B:F9:5B:D5:24:F4:F4:FA:F9:70:24:CD:27:08:48:44"]      }    }]
